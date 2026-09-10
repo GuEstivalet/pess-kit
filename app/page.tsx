@@ -337,7 +337,7 @@ Acompanho o texto ao longo do meu processo de leitura e divido essa experiência
     <div className="mt-12 flex justify-center">
       <div className="inline-flex items-center gap-3 bg-white text-[#5E8C61] px-8 py-3 rounded-full font-bold shadow-xl">
         <Instagram className="w-5 h-5" />
-        <span>Comunidade de 8.600 seguidores</span>
+        <span>Comunidade de 13.400 seguidores</span>
       </div>
     </div>
   </div>
